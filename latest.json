@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.1.apk",
+  "changelog": "Cinematic space intro with chime. Home/Search landing, hamburger drawer, bottom navigation. Proper fullscreen video player. WhatsApp voice notes hidden. Skeleton shimmer and modern spinner. Auto update checker.",
+  "sha256": "9e0f51d96af46c3eb8ec279e05fdfed51433422aca654c9b0c8dedb5f2726f6b"
+}
