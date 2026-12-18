@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.2.apk",
-  "changelog": "Online search: play music, play video, download. One theme full screen. Guest icon, Settings in menu and bottom bar. Pop-up video, ask before video as audio, mini player on return, Last 50 Played.",
-  "sha256": "0364243da579da377846536bd13ffc4bcd195349fc803e314cc4a7e6e2c1e69e"
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.3.apk",
+  "changelog": "Home like YouTube Music with genres, artists, favourites, You might like. Canvas disc player with spiking bars, swipe next/previous, synced lyrics tab, official music first in search, notification seek and resume same position fixed.",
+  "sha256": "3b860b3c0b50781bd9a6693fc6ef79998188a7c1a391f2ca1f3b323f9d632a10"
 }
