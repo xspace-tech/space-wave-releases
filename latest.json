@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.3.apk",
-  "changelog": "Home like YouTube Music with genres, artists, favourites, You might like. Canvas disc player with spiking bars, swipe next/previous, synced lyrics tab, official music first in search, notification seek and resume same position fixed.",
-  "sha256": "3b860b3c0b50781bd9a6693fc6ef79998188a7c1a391f2ca1f3b323f9d632a10"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.apk",
+  "changelog": "Music finished: Settings own page 49 settings, own downloads percent, cache last 20, play as it downloads, player opens instantly, back fixed, exact lyrics, Identify, auto-sync pull refresh.",
+  "sha256": "de0fb5e1b2b9817aa5b5ba9bd635503784a5b588864c836c1f6fb454c8e0bb2a"
 }
