@@ -1,7 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.4.1",
-  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.1.apk",
-  "changelog": "Fixes: online songs load with percent then play (Kumbaya), spikes only when truly playing, lyrics saved in app storage offline, settings on respective pages, Identify own mic no Google popup, tile logos, notification logo, home history, artist full songs, playlist download.",
-  "sha256": "addf1925384f67a877d767fbe7ce685006a55ba086843bc60f43e7893c9d3ec7"
+  "versionCode": 7,
+  "versionName": "1.0.4.2",
+  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.2.apk",
+  "changelog": "Fixes: music plays again online and offline (local songs/videos no internet blocker), online songs load with percent and real duration, honest errors with working Retry, mandatory full intro no tap-to-skip, updater installs from already-downloaded update without re-downloading.",
+  "sha256": "2a2ec503f11fd9c306889b38cb1d6472122b660306939d897d4b756a97258d3c",
+  "sizeBytes": 14701793
 }
