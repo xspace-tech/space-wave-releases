@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.apk",
-  "changelog": "Music finished: Settings own page 49 settings, own downloads percent, cache last 20, play as it downloads, player opens instantly, back fixed, exact lyrics, Identify, auto-sync pull refresh.",
-  "sha256": "de0fb5e1b2b9817aa5b5ba9bd635503784a5b588864c836c1f6fb454c8e0bb2a"
+  "versionCode": 6,
+  "versionName": "1.0.4.1",
+  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.1.apk",
+  "changelog": "Fixes: online songs load with percent then play (Kumbaya), spikes only when truly playing, lyrics saved in app storage offline, settings on respective pages, Identify own mic no Google popup, tile logos, notification logo, home history, artist full songs, playlist download.",
+  "sha256": "addf1925384f67a877d767fbe7ce685006a55ba086843bc60f43e7893c9d3ec7"
 }
