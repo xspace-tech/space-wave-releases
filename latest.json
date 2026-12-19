@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.4.2",
-  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.2.apk",
-  "changelog": "Fixes: music plays again online and offline (local songs/videos no internet blocker), online songs load with percent and real duration, honest errors with working Retry, mandatory full intro no tap-to-skip, updater installs from already-downloaded update without re-downloading.",
-  "sha256": "2a2ec503f11fd9c306889b38cb1d6472122b660306939d897d4b756a97258d3c",
-  "sizeBytes": 14701793
+  "versionCode": 8,
+  "versionName": "1.0.4.3",
+  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.3.apk",
+  "changelog": "Fixes: bass and treble sliders work through EQ, video settings separate from music player settings, floating window honest permission check with mini-player, paused notification stays, player restores after restart paused, lyrics saved-first with bulk download.",
+  "sha256": "69cec49ded4832316479ee366d7771644bbe69d06eb9c5fcb05767030b8662f4",
+  "sizeBytes": 14614950
 }
