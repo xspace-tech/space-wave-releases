@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.4.4",
-  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.4.apk",
-  "changelog": "Player loading fixed, downloads one notification with percent and SPACE WAVE icon, playlist progress, duplicate songs removed, artist fixed, lyrics 3 lines and tap seek stays in same song.",
-  "sha256": "0b86812d2aea76c4d86fcc2d02b7eeb0285d04e50152250292182279e7328eb1",
-  "sizeBytes": 14631390
+  "versionCode": 10,
+  "versionName": "1.0.4.5",
+  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.5.apk",
+  "changelog": "Downloads carry real artist, album, cover and lyrics inside the file, downloaded notification, artist and covers fixed, duplicate recommendations removed, lyrics lookup fixed, notification icons fixed, theme photo with crop applies everywhere, drawer follows theme and stays closed, tap no longer skips (swipe only), wavy snake seeker, EQ presets move sliders, music and video settings separate, home-screen widget with real controls, sort A-Z newest oldest.",
+  "sha256": "1aab9917c2f66a3f40f4a9dd230a00d34279031207d04ffcb194d3fc5a307df9",
+  "sizeBytes": 14739190
 }
