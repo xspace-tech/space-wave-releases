@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.4.5",
-  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.5.apk",
-  "changelog": "Downloads carry real artist, album, cover and lyrics inside the file, downloaded notification, artist and covers fixed, duplicate recommendations removed, lyrics lookup fixed, notification icons fixed, theme photo with crop applies everywhere, drawer follows theme and stays closed, tap no longer skips (swipe only), wavy snake seeker, EQ presets move sliders, music and video settings separate, home-screen widget with real controls, sort A-Z newest oldest.",
-  "sha256": "1aab9917c2f66a3f40f4a9dd230a00d34279031207d04ffcb194d3fc5a307df9",
-  "sizeBytes": 14739190
+  "versionCode": 11,
+  "versionName": "1.0.4.6",
+  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.6.apk",
+  "changelog": "Settings and Library settings now open as solid readable pages with a clear back arrow. Lyrics fixed, saved lyrics play offline, and if a song name is wrong SPACE WAVE identifies a short sample to find the right lyrics. Offline dashboard with Recently downloaded playlist when there is no internet. Downloads carry real artist, album, cover and lyrics inside the file - download again to repair old songs. Real artist everywhere, duplicates merged. Wavy snake seeker visible even when paused. Colourful hamburger drawer that stays closed and closes when you tap outside it.",
+  "sha256": "4782f54c3ace33bdb0f2fcc5f162759d122361e62060d5e95d35ee30192b97f8",
+  "sizeBytes": 14821110
 }
