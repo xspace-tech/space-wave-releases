@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.4.3",
-  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.3.apk",
-  "changelog": "Fixes: bass and treble sliders work through EQ, video settings separate from music player settings, floating window honest permission check with mini-player, paused notification stays, player restores after restart paused, lyrics saved-first with bulk download.",
-  "sha256": "69cec49ded4832316479ee366d7771644bbe69d06eb9c5fcb05767030b8662f4",
-  "sizeBytes": 14614950
+  "versionCode": 9,
+  "versionName": "1.0.4.4",
+  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.4.apk",
+  "changelog": "Player loading fixed, downloads one notification with percent and SPACE WAVE icon, playlist progress, duplicate songs removed, artist fixed, lyrics 3 lines and tap seek stays in same song.",
+  "sha256": "0b86812d2aea76c4d86fcc2d02b7eeb0285d04e50152250292182279e7328eb1",
+  "sizeBytes": 14631390
 }
