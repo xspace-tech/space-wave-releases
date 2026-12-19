@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.4.8",
-  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.8.apk",
-  "changelog": "Freeze fix: the app should no longer stop responding on the Lyrics tab. Lyrics, seeker and play/pause now move smoothly and truthfully while music plays. Library sync runs in the background without hanging, and songs show their real artist and cover instead of Unknown artist with plain tiles. Animation and blurred backgrounds are lighter so the phone stays smooth. Install over your current SPACE WAVE - do not uninstall.",
-  "sha256": "da74b3a82ee03bc151327cd09c360c7183ba11a81813a8f15f9b4ce057047a5b",
-  "sizeBytes": 14903046
+  "versionCode": 14,
+  "versionName": "1.0.4.9",
+  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.9.apk",
+  "changelog": "Your old downloads are repaired in the background: real artist (including featured artists), cover and lyrics are now written inside the song files, so other players read them correctly too, and the Library no longer shows Unknown artist with plain tiles. Tapping Next fast can no longer show the previous song's cover, lyrics or time under the new title. The notification player card now shows the cover, a moving seeker and a proper Pause button, and stays after you leave the app. Tapping a song on an artist page queues the artist's full song list, the mini-player stays on Home, Artist and Playlist pages, artist photos no longer flip, and voice notes and briefings no longer pollute your Songs list. Install over your current SPACE WAVE - do not uninstall.",
+  "sha256": "5065e9b7ec7c26d16183d4d65e1a77c233591972e8b7dcb2e1c2df99b81619ac",
+  "sizeBytes": 14952198
 }
