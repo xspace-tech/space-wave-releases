@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.4.6",
-  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.6.apk",
-  "changelog": "Settings and Library settings now open as solid readable pages with a clear back arrow. Lyrics fixed, saved lyrics play offline, and if a song name is wrong SPACE WAVE identifies a short sample to find the right lyrics. Offline dashboard with Recently downloaded playlist when there is no internet. Downloads carry real artist, album, cover and lyrics inside the file - download again to repair old songs. Real artist everywhere, duplicates merged. Wavy snake seeker visible even when paused. Colourful hamburger drawer that stays closed and closes when you tap outside it.",
-  "sha256": "4782f54c3ace33bdb0f2fcc5f162759d122361e62060d5e95d35ee30192b97f8",
-  "sizeBytes": 14821110
+  "versionCode": 12,
+  "versionName": "1.0.4.7",
+  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.7.apk",
+  "changelog": "No more floating music bubble covering the app - pop-up is for video only, tap the Pop-up icon inside the video player. Music keeps playing in the background and the player stays in your notification bar, even after a phone restart. Downloads moved into the Library where they belong. Artist circles and Favourites cards now show real covers, missing covers like Yes Bana are fetched and saved, and folder names are never shown as the artist. Library tabs show full names, nothing cut off. Player animation dances with the music, synced lyrics move again, and the whole app moves smoother. Install over your current SPACE WAVE - do not uninstall.",
+  "sha256": "ce8a9a758fc2d2dd43641c64ccb38e12d4d2a6e9086df6b61c5d2678ee36a847",
+  "sizeBytes": 14837510
 }
