@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.5.0",
-  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.5.0.apk",
-  "changelog": "Recently Played is fixed: no more giant pink button, the download count matches the header, and songs are in true last-played order with covers showing instantly. Lyrics now belong to the song playing (no more next-song lyrics), start honestly in the intro and advance with the singing. Wrong covers and mixed-up artists are repaired: player, list and cover agree, source names are cleaned from titles, and truncated songs are fixed. Next now shows an honest loading spinner with percent instead of a frozen pause icon, and songs no longer land paused. Home history updates live in play order, artist circles show the artist photo or clean initials (never cropped cover text), and favourite cards are readable. The player shows one clean spike ring around the disc, and the notification card keeps the cover, seeker and Pause button. Install over your current SPACE WAVE - do not uninstall.",
-  "sha256": "aecbd98de273bbe2308b1cd000b29fb8687b02ce1e64183d1abb5c7f046d0194",
-  "sizeBytes": 14968582
+  "versionCode": 16,
+  "versionName": "1.0.5.1",
+  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.5.1.apk",
+  "changelog": "Pause works now: tap pause and the music stops at once, the icon flips to Play, and there is no Buffering flash. Pausing while a song is still loading keeps it paused when the load finishes, and resume starts instantly. Loop and shuffle now stick: tap loop for repeat-all, again for repeat-one, again for off; shuffle stays on, and both are remembered when you close and reopen the app. Music player settings has a new Clear / Reset audio button: one tap returns the equalizer to Flat 0/0/0, turns Karaoke off and speed back to 1.00x, while your Custom values are kept and come back when you tap Custom. Preset taps move the sliders instantly. Songs start faster on Next, Buffering shows a percent, and a stuck stream shows an honest error with Retry instead of buffering forever. The notification card keeps up with rapid Next, showing the current song cover, title, artist, Pause and a moving seeker. The Lyrics tab stays open across Next, songs with no lyrics are remembered so there is no repeated searching, and the lyrics card and bold line show properly. Faded appears once as Alan Walker 3:32 with its cover, junk entries like ringtone and vocal clips are out of the queue, covers arrive with the song instead of a purple disc, and dark covers are readable. Install over your current SPACE WAVE - do not uninstall.",
+  "sha256": "34ab41c13877f5fc116d3b3e55f96d78366645f41b98f654115ab2e0e19e2497",
+  "sizeBytes": 14984966
 }
