@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.4.9",
-  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.4.9.apk",
-  "changelog": "Your old downloads are repaired in the background: real artist (including featured artists), cover and lyrics are now written inside the song files, so other players read them correctly too, and the Library no longer shows Unknown artist with plain tiles. Tapping Next fast can no longer show the previous song's cover, lyrics or time under the new title. The notification player card now shows the cover, a moving seeker and a proper Pause button, and stays after you leave the app. Tapping a song on an artist page queues the artist's full song list, the mini-player stays on Home, Artist and Playlist pages, artist photos no longer flip, and voice notes and briefings no longer pollute your Songs list. Install over your current SPACE WAVE - do not uninstall.",
-  "sha256": "5065e9b7ec7c26d16183d4d65e1a77c233591972e8b7dcb2e1c2df99b81619ac",
-  "sizeBytes": 14952198
+  "versionCode": 15,
+  "versionName": "1.0.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/xspace-tech/space-wave-releases/main/SPACE-WAVE-v1.0.5.0.apk",
+  "changelog": "Recently Played is fixed: no more giant pink button, the download count matches the header, and songs are in true last-played order with covers showing instantly. Lyrics now belong to the song playing (no more next-song lyrics), start honestly in the intro and advance with the singing. Wrong covers and mixed-up artists are repaired: player, list and cover agree, source names are cleaned from titles, and truncated songs are fixed. Next now shows an honest loading spinner with percent instead of a frozen pause icon, and songs no longer land paused. Home history updates live in play order, artist circles show the artist photo or clean initials (never cropped cover text), and favourite cards are readable. The player shows one clean spike ring around the disc, and the notification card keeps the cover, seeker and Pause button. Install over your current SPACE WAVE - do not uninstall.",
+  "sha256": "aecbd98de273bbe2308b1cd000b29fb8687b02ce1e64183d1abb5c7f046d0194",
+  "sizeBytes": 14968582
 }
